@@ -1,0 +1,6 @@
+{
+  "name": "MindBreak AI",
+  "description": "Study Smarter. Relax Better. Enjoy Student Life. An AI-powered student productivity, study planning, and relaxation companion.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
